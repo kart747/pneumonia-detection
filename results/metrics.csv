@@ -1,0 +1,3 @@
+model,accuracy,precision,recall (sensitivity),specificity,f1,roc_auc
+Custom CNN,0.7997,0.7613,0.9897,0.4829,0.8606,0.9416
+DenseNet121 (TL),0.8301,0.8034,0.9641,0.6068,0.8765,0.9467
